@@ -1,0 +1,102 @@
+{
+  "users": {
+    "dev_admin_1774942610344": {
+      "uid": "dev_admin_1774942610344",
+      "email": "admin@institution.edu",
+      "displayName": "Admin",
+      "photoURL": "",
+      "role": "admin",
+      "isActive": true,
+      "department": "General",
+      "createdAt": "2026-03-31T07:36:50.344Z",
+      "lastLoginAt": "2026-03-31T07:36:50.344Z",
+      "updatedAt": "2026-03-31T07:51:58.863Z"
+    },
+    "rPB71hyU7qdC1a3ZKF8QI6AAby33": {
+      "uid": "rPB71hyU7qdC1a3ZKF8QI6AAby33",
+      "email": "23x01a05al@nrcmec.org",
+      "displayName": "05AL RAHUL",
+      "photoURL": "https://lh3.googleusercontent.com/a/ACg8ocKqEdBwxR0kaatDYtI8IZRQQeRlD4DNe0rDoeCJnetkWfPk5KI=s96-c",
+      "role": "faculty",
+      "isActive": true,
+      "department": "General",
+      "createdAt": "2026-03-31T14:57:36.129Z",
+      "lastLoginAt": "2026-03-31T18:25:38.062Z"
+    }
+  },
+  "weeks": {
+    "1774943243255_w7gg82": {
+      "title": "Week 14 Report - 2026",
+      "weekNumber": 14,
+      "year": 2026,
+      "startDate": "2026-03-30T00:00:00.000Z",
+      "endDate": "2026-04-05T00:00:00.000Z",
+      "description": "",
+      "academicYear": "2025-26",
+      "semester": "Even Semester",
+      "status": "upcoming",
+      "sectionStatus": {
+        "faculty_achievements": "in_progress",
+        "placements": "in_progress"
+      },
+      "createdBy": "dev_admin_1774942610344",
+      "createdAt": "2026-03-31T07:47:23.255Z"
+    }
+  },
+  "notifications": {},
+  "entries": {
+    "1774943270999_1z7t4h": {
+      "weekId": "1774943243255_w7gg82",
+      "sectionType": "faculty_achievements",
+      "data": {
+        "faculty_name": "Dr. Rajesh Kumar",
+        "department": "Computer Science",
+        "achievement": "Best Research Paper Award at International IEEE Conference on AI and Machine Learning",
+        "date": "2026-03-28",
+        "level": "National"
+      },
+      "createdBy": "dev_admin_1774942610344",
+      "createdByName": "Admin",
+      "status": "approved",
+      "isDeleted": false,
+      "versions": [],
+      "createdAt": "2026-03-31T07:47:50.999Z"
+    },
+    "1774943303978_gpjof5": {
+      "weekId": "1774943243255_w7gg82",
+      "sectionType": "placements",
+      "data": {
+        "student_name": "Priya Sharma",
+        "department": "CSE",
+        "company": "Google",
+        "role": "Software Engineer",
+        "package_lpa": "28",
+        "date": "2026-03-25",
+        "placement_type": "On-Campus"
+      },
+      "createdBy": "dev_admin_1774942610344",
+      "createdByName": "Admin",
+      "status": "approved",
+      "isDeleted": false,
+      "versions": [],
+      "createdAt": "2026-03-31T07:48:23.978Z"
+    },
+    "1774947070460_56iueg": {
+      "weekId": "1774943243255_w7gg82",
+      "sectionType": "faculty_achievements",
+      "data": {
+        "faculty_name": "fgbfgb",
+        "department": "cse",
+        "achievement": " to download the actual JSON key from Firebase C",
+        "date": "2006-05-23",
+        "level": "National"
+      },
+      "createdBy": "dev_admin_1774942610344",
+      "createdByName": "Admin",
+      "status": "submitted",
+      "isDeleted": false,
+      "versions": [],
+      "createdAt": "2026-03-31T08:51:10.460Z"
+    }
+  }
+}

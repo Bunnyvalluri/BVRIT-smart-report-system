@@ -1,0 +1,36 @@
+# Node
+node_modules/
+dist/
+build/
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Firebase
+serviceAccountKey.json
+*.pem
+*.key
+*.cert
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test/Temp
+test-key-validation.js
+reformat-key.js
+inspect-key.js
+fix.js
+fix-env.js
+repair-key.js
+inspect-tail.js
+test-crypto.js
+/tmp/
